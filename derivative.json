@@ -1,0 +1,11 @@
+{
+  "slug": "sol-wbtc-rewards",
+  "symbol": "SWBTC",
+  "pair": "SOL/WBTC",
+  "strategy": "pair_momentum_v1",
+  "bankroll_sol": 0.1,
+  "public_url": "http://localhost:3000/d/sol-wbtc-rewards",
+  "dashboard_url": "http://localhost:8082",
+  "pumpfun_url": "https://pump.fun/coin/DRY_SWBTC_sol-wbtc",
+  "token_mint": "DRY_SWBTC_sol-wbtc"
+}
